@@ -1,146 +1,146 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>测压工具箱 - 自定义线程版</title>
-    <style>
-        /* 原有样式保持不变 */
-        .alert {
-            background: #FFEEEE;
-            border: 1px solid #FF6B6B;
-            padding: 12px;
-        }
-        body {
-            font-family: "Microsoft YaHei", sans-serif;
-            background: #F5F5F5;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-        }
-        .card {
-            background: white;
-            border-radius: 20px;
-            padding: 25px;
-            width: 90%;
-            max-width: 400px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .header h1 {
-            font-size: 22px;
-            color: #333;
-            margin-bottom: 8px;
-        }
-        .header p {
-            color: #666;
-            font-size: 14px;
-        }
-        .input-group {
-            margin-bottom: 16px;
-        }
-        .input-group label {
-            display: block;
-            margin-bottom: 6px;
-            color: #555;
-        }
-        .input-group input {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #DDD;
-            border-radius: 16px;
-            font-size: 15px;
-        }
-        .btn-group {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 16px; /* 新增：给按钮组添加底部间距 */
-        }
-        .btn {
-            flex: 1;
-            padding: 12px;
-            border: none;
-            border-radius: 16px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-        .start-btn {
-            background: #007AFF;
-            color: white;
-        }
-        .stop-btn {
-            background: #FF3B30;
-            color: white;
-            display: none;
-        }
-        .music-btn {
-            background: #9C27B0;
-            color: white;
-            margin-top: 12px; /* 新增：音乐按钮顶部间距 */
-        }
-        .response-area {
-            margin-top: 20px;
-            border: 1px solid #DDD;
-            border-radius: 12px;
-            padding: 15px;
-            min-height: 120px;
-            background: #FFF;
-            color: #333;
-            overflow-y: auto;
-            font-size: 14px;
-        }
-        .api1 { color: #007AFF; }
-        .api2 { color: #00CC66; }
-        .api3 { color: #9C27B0; }
-        .api4 { color: #FF9500; }
-        .api5 { color: #5856D6; }
-        .api6 { color: #E64398; }
-        .error { color: #FF3B30; }
-        .footer {
-            margin-top: 20px;
-            color: #007AFF;
-            font-size: 13px;
-            text-align: center;
-        }
-    </style>
-    <script src="js/jq.js"></script>
-</head>
-<body id="v1">
-    <div id="v2" class="card">
-        <div id="v3" class="header">
-            <h1 id="v4">欢迎使用测压工具箱v1.0整合私人订制测试版</h1>
-            <p id="v5">此版本由沈安制作，仅供交给部分用户测试使用🎉🎉· 此版本由6个接口进行请求（GET/POST）</p>
+按钮<！DOCTYPE html>超文本标记语言>
+<超文本标记语言 朗="zh-CN">
+<头>
+    <元 字符集="UTF-8">
+    <元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
+    <标题>测压工具箱 - 自定义线程版</标题>
+    <风格>
+/* 原有样式保持不变 */
+.警惕的 {
+背景：#费用；
+边界：1PX固体#FF6B6B；
+填充：12px；
+}
+身体 {
+字体系列："微软雅黑"，无衬线；
+背景：#F5F5F5；
+显示:弯曲;
+挠曲方向:柱;
+对齐项目:中心;
+填充：20px；
+}
+.卡片 {
+背景:白色的;
+边界半径：20px；
+填充：25px；
+宽度:90%;
+最大宽度：400px；
+箱形阴影：08px24px RGBA(0,0,0,0.1);
+}
+.页眉 {
+文本对齐:中心;
+底边距：20px；
+}
+.页眉H1{
+字体大小：22px；
+颜色: #333;
+底边距：8px；
+}
+.页眉p{
+颜色: #666;
+字体大小：14px；
+}
+.输入组 {
+底边距：16px；
+}
+.输入组 标签 {
+显示:块;
+底边距：6px；
+颜色: #555;
+}
+.输入组 输入 {
+宽度:100%;
+填充：12px；
+边境：1PX固体#DDD；
+边界半径：16px；
+字体大小：15px；
+}
+.btn-群{
+显示:弯曲;
+差距：8px；
+底边距：16px；/*新增：给按钮组添加底部间距*/
+}
+.btn{
+弯曲:1;
+填充：12px；
+边境:没有一个;
+边界半径：16px；
+字体大小：16px；
+光标:指针;
+}
+.start-btn{
+背景：#007AFF；
+颜色:白色的;
+}
+.stop-btn{
+背景：#FF3B30；
+颜色:白色的;
+显示:没有一个;
+}
+.音乐-btn{
+背景：#9C27B0；
+颜色:白色的;
+上边距：12px；/*新增：音乐按钮顶部间距*/
+}
+.响应区 {
+上边距：20px；
+边境：1PX固体#DDD；
+边界半径：12px；
+填充：15px；
+最小高度：120px；
+背景：#FFF；
+颜色: #333;
+溢流y：自动；
+字体大小：14px；
+}
+.API1{颜色：#007AFF；}
+.API2{颜色：#00CC66；}
+.api3{颜色：#9C27B0；}
+.API4{颜色：#FF9500；}
+.api5{颜色：#5856D6；}
+.api6{颜色：#E64398；}
+.误差{颜色：#FF3B30；}
+.页脚 {
+上边距：20px；
+颜色：#007AFF；
+字体大小：13px；
+文本对齐:中心;
+}
+    </风格>
+    <脚本 src="js/jq.js"></脚本>
+</头>
+<身体 身份标识="v1">
+    <div 身份标识="v2" 班级="卡">
+        <div 身份标识="v3" 班级="页眉">
+            <H1 身份标识="v4">欢迎使用测压工具箱v1.0整合私人订制测试版</H1>
+            <p 身份标识="v5">此版本由沈阳制作，仅供交给部分用户测试使用🎉🎉·此版本由6个接口进行请求(GET/POST)</p>
         </div>
-        <div id="v6" class="alert">
-            ⚠️ 重要警告：
-            <br id="v7"> 1. 浏览器默认限制同一域名并发连接（通常6个），设置过高可能导致请求阻塞
-            <br id="v8"> 2. 5-10线程可能触发服务器反爬机制，导致IP封禁
-            <br id="v9"> 3. 仅允许测试自有资源，违法使用需承担法律责任
-            <br id="v10"> 4. 高频请求会消耗大量网络资源，建议谨慎使用
-        </div>
+        <div 身份标识="v6" 班级="警报">
+⚠️   重要警告：
+            <溴 身份标识="v7">1. 浏览器默认限制同一域名并发连接（通常6个），设置过高可能导致请求阻塞
+            <溴 身份标识="v8">2. 5-10线程可能触发服务器反爬机制，导致IP封禁
+            <溴 身份标识="v9">3. 仅允许测试自有资源，违法使用需承担法律责任
+            <溴 身份标识="v10">4. 高频请求会消耗大量网络资源，建议谨慎使用
+</div>
         
-        <!-- 新增音乐播放按钮 -->
-        <button class="btn music-btn" id="musicBtn">播放音乐 - 七里香（女声版）</button>
-        <audio id="musicPlayer" preload="none">
-            <source src="qlx.mp3" type="audio/mpeg">
+<! -- 新增音乐播放按钮 -->
+        <按钮 班级="btn音乐-btn" 身份标识="音乐Btn">播放音乐 - 七里香（女声版）</按钮>
+        <音频 身份标识="音乐播放器" 预加载="无">
+            <来源 src="qlx.mp3" 类型="音频/MPEG">
             您的浏览器不支持音频播放
-        </audio>
+        </音频>
         
-        <div id="v11" class="input-group">
-            <label id="v12" for="phone">目标手机号</label>
-            <input type="text" id="phone" placeholder="输入11位手机号">
+        <div 身份标识="v11" 班级="输入组">
+            <标签 身份标识="v12" 为="电话">目标手机号</标签>
+            <输入 类型="文本" 身份标识="电话" 占位符="输入11位手机号">
         </div>
-        <div id="v13" class="input-group">
-            <label id="v14" for="threads">单接口并发数（5-10，注意浏览器限制）</label>
-            <input type="number" id="threads" value="5" min="5" max="10">
+        <div 身份标识="v13" 班级="输入组">
+            <标签 身份标识="v14" 为="线程">单接口并发数（5-10，注意浏览器限制）</标签>
+            <输入 类型="数字" 身份标识="线程" 价值="5" 最小值="5" 最大值="10">
         </div>
-        <div id="v15" class="btn-group">
-            <button class="btn start-btn" id="startBtn">开始持续发送</button>
-            <button class="btn stop-btn" id="stopBtn">停止发送</button>
+        <div 身份标识="v15" 班级="btn组">
+            <按钮 班级="btn start-btn" 身份标识="startBtn">开始持续发送</按钮>
+            <按钮 班级="btn停止-btn" 身份标识="stopBtn">停止发送</按钮>
         </div>
         <div class="response-area" id="responseBox">
             （点击「开始」后显示实时响应）
